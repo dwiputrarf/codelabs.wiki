@@ -42,4 +42,6 @@ Selanjutnya tambahkan resource baru untuk Android O (API level 26) pada `res/mip
     <foreground android:drawable="@drawable/ic_launcher_foreground" />
 </adaptive-icon>
 ```
-
+source :
+* https://medium.com/google-design/designing-adaptive-icons-515af294c783
+* https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive?hl=en
